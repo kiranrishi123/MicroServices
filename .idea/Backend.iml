@@ -8,5 +8,8 @@
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
     <orderEntry type="library" name="Maven: org.springframework:spring-web:6.2.19" level="project" />
+    <orderEntry type="library" name="Maven: org.springframework.boot:spring-boot-autoconfigure:3.5.16" level="project" />
+    <orderEntry type="library" name="Maven: org.springframework.boot:spring-boot:3.5.16" level="project" />
+    <orderEntry type="library" name="Maven: org.springframework:spring-context:6.2.19" level="project" />
   </component>
 </module>
